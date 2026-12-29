@@ -1,10 +1,16 @@
 # atlas-018-chowmatrix
 
-Infinitely growable branching-tree matrix delay
+**Echo branches** · Branch echoes into a stereo tap pattern.
+
+![Atlas 018 Echo branches CLAP editor with Branch, Ratio, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Chowdhury-DSP/ChowMatrix](https://github.com/Chowdhury-DSP/ChowMatrix) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Infinitely growable branching-tree matrix delay
 
 ## Download (Linux & macOS CLAP)
 
